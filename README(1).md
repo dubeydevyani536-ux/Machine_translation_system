@@ -150,5 +150,5 @@ allowing a single Transformer model to translate into multiple languages.
 
 ## 👨‍💻 Author
 
-**Shreyansh Dewangan**  
+**Devyani Dubey**  
 Indian Institute of Technology Kanpur
